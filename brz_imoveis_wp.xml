@@ -1,14 +1,76 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <imoveis>
   <imovel>
+    <codigo>BRZ-PORTALENCANTOSDEMARA</codigo>
+    <titulo>PORTAL ENCANTOS DE MARATIM</titulo>
+    <descricao>Clicando em "Aceito todos os Cookies", você concorda com o armazenamento de cookies no seu dispositivo para melhorar a experiência e navegação no site.</descricao>
+    <rua>RUA RAPHAELA CÂNCER, 115</rua>
+    <cidade>Ubatuba</cidade>
+    <estado>SP</estado>
+    <bairro/>
+    <area_util>49.16</area_util>
+    <quartos>2</quartos>
+    <vagas>1</vagas>
+    <banheiros>1</banheiros>
+    <preco>0</preco>
+    <mostrar_preco>nao</mostrar_preco>
+    <status_obra>Lançamento</status_obra>
+    <tipo_imovel>Apartamento</tipo_imovel>
+    <url_origem>https://www.brzempreendimentos.com/empreendimentos/portal-encantos-de-maratim</url_origem>
+    <fotos>
+      <foto>https://www.brzempreendimentos.com/img/w1600/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi82LzA1ZjkxMTlkLTAwMDYtNGQ2Mi04YzM1LTUzODAzYTViNjA0MS53ZWJwP3N2PTIwMjQtMTEtMDQmc3M9YmZxdCZzcnQ9c2NvJnNwcj1odHRwcyZzdD0yMDI1LTA5LTMwVDEzJTNBMjQlM0ExMlomc2U9MjAyNi0xMi0zMVQyMSUzQTM5JTNBMTJaJnNwPXJ3ZGxhY3VwaXl0Zngmc2lnPWFiVnFCMGl2ZFhGdnA2MElWQ1NiWUVMJTJGVk43T2wlMkJHSzR2a2UlMkJvdzZsVEUlM0Q.webp</foto>
+      <foto>https://www.brzempreendimentos.com/img/w800/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi82LzA1ZjkxMTlkLTAwMDYtNGQ2Mi04YzM1LTUzODAzYTViNjA0MS53ZWJwP3N2PTIwMjQtMTEtMDQmc3M9YmZxdCZzcnQ9c2NvJnNwcj1odHRwcyZzdD0yMDI1LTA5LTMwVDEzJTNBMjQlM0ExMlomc2U9MjAyNi0xMi0zMVQyMSUzQTM5JTNBMTJaJnNwPXJ3ZGxhY3VwaXl0Zngmc2lnPWFiVnFCMGl2ZFhGdnA2MElWQ1NiWUVMJTJGVk43T2wlMkJHSzR2a2UlMkJvdzZsVEUlM0Q.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/faf45b19-2516-4ec6-b4a8-6415887e2cb9.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/9d95e37e-c2dd-47b1-af0c-422537c5ffc4.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/6d375435-a561-436f-b17c-332eb0ef7a05.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/1e1ddb2f-0b1e-4be9-86c4-f1e76fc6ff79.webp</foto>
+    </fotos>
+  </imovel>
+  <imovel>
+    <codigo>BRZ-PORTALTORRESDEBOREAL</codigo>
+    <titulo>PORTAL TORRES DE BOREAL</titulo>
+    <descricao>Clicando em "Aceito todos os Cookies", você concorda com o armazenamento de cookies no seu dispositivo para melhorar a experiência e navegação no site.</descricao>
+    <rua>RUA JOSÉ VEDOVATTO, 1.667</rua>
+    <cidade>Sumaré</cidade>
+    <estado>SP</estado>
+    <bairro/>
+    <area_util>45.94</area_util>
+    <quartos>2</quartos>
+    <vagas>1</vagas>
+    <banheiros>1</banheiros>
+    <preco>0</preco>
+    <mostrar_preco>nao</mostrar_preco>
+    <status_obra>Lançamento</status_obra>
+    <tipo_imovel>Apartamento</tipo_imovel>
+    <url_origem>https://www.brzempreendimentos.com/empreendimentos/portal-torres-de-boreal</url_origem>
+    <fotos>
+      <foto>https://www.brzempreendimentos.com/img/w1600/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi8yLzhiYTJjZjZmLWE1NjUtNDRhYy04NTdhLTMzYmRjZmU3NDVjNS53ZWJwP3N2PTIwMjQtMTEtMDQmc3M9YmZxdCZzcnQ9c2NvJnNwcj1odHRwcyZzdD0yMDI1LTA5LTMwVDEzJTNBMjQlM0ExMlomc2U9MjAyNi0xMi0zMVQyMSUzQTM5JTNBMTJaJnNwPXJ3ZGxhY3VwaXl0Zngmc2lnPWFiVnFCMGl2ZFhGdnA2MElWQ1NiWUVMJTJGVk43T2wlMkJHSzR2a2UlMkJvdzZsVEUlM0Q.webp</foto>
+      <foto>https://www.brzempreendimentos.com/img/w800/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi8yLzhiYTJjZjZmLWE1NjUtNDRhYy04NTdhLTMzYmRjZmU3NDVjNS53ZWJwP3N2PTIwMjQtMTEtMDQmc3M9YmZxdCZzcnQ9c2NvJnNwcj1odHRwcyZzdD0yMDI1LTA5LTMwVDEzJTNBMjQlM0ExMlomc2U9MjAyNi0xMi0zMVQyMSUzQTM5JTNBMTJaJnNwPXJ3ZGxhY3VwaXl0Zngmc2lnPWFiVnFCMGl2ZFhGdnA2MElWQ1NiWUVMJTJGVk43T2wlMkJHSzR2a2UlMkJvdzZsVEUlM0Q.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/2/4ccfdcdc-ab13-40cd-a6a5-24cb13340529.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/2/5155cab5-3496-4449-bfb5-6be2675fb859.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/2/ac5e874c-fd94-42a9-9a2e-a5f7d0ed9e60.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/2/eefd3f5f-3023-4ab3-91c5-4590018c9fdb.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/2/2e5414f4-230d-405e-a52d-59078f0c5560.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/2/77392f8f-47bb-40fa-9948-7554990f58a2.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/2/f3f2ef59-068f-4865-b7b3-21d76b4b863c.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/2/047ea034-05de-4d7c-aa55-08aa28294c62.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/2/4b22f115-f9b6-401b-ae1a-f21c20d35e7f.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/2/9237fc71-36fc-4c2b-9d8e-7e4014592277.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/2/6f258b57-c499-4c2b-a7a6-cb259a9974da.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/2/e1972e0b-f86c-4459-bfb6-9d9ff937611c.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/2/04f3de89-e50a-48c9-8c07-d48b2c7cb9ff.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/6/da1ffefc-a7ed-479e-b650-bbc8ccc4655d.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/6/4ce17880-10f9-499a-bb31-b98ffa9f4a82.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/6/103c85cb-a508-4d24-aee7-8d83a9f9410c.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/6/013f05c4-93e8-4f7a-a777-9d629e758e45.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/6/928a2c83-86c0-4108-b70a-1f8b4860de70.webp</foto>
+    </fotos>
+  </imovel>
+  <imovel>
     <codigo>BRZ-SEMTTULO</codigo>
     <titulo>SEM TÍTULO</titulo>
-    <descricao>
-                Ao clicar em "Enviar mensagem", você concorda com a nossa
-                
-                    Política de Privacidade.
-                </descricao>
-    <rua>Endereço a consultar</rua>
+    <descricao>Clicando em "Aceito todos os Cookies", você concorda com o armazenamento de cookies no seu dispositivo para melhorar a experiência e navegação no site.</descricao>
+    <rua>Av. Cel. Silva Telles, 1002 - 4º andar - Cambuí, Campinas - SP</rua>
     <cidade>São Paulo</cidade>
     <estado>SP</estado>
     <bairro/>
@@ -20,7 +82,7 @@
     <mostrar_preco>nao</mostrar_preco>
     <status_obra>Em Construção</status_obra>
     <tipo_imovel>Apartamento</tipo_imovel>
-    <url_origem>https://www.brzempreendimentos.com/empreendimentos/portal-encantos-de-maratim</url_origem>
+    <url_origem>https://www.brzempreendimentos.com/empreendimentos/portal-jardim-de-antares</url_origem>
     <fotos/>
   </imovel>
   <imovel>
@@ -39,74 +101,8 @@
     <mostrar_preco>nao</mostrar_preco>
     <status_obra>Em Construção</status_obra>
     <tipo_imovel>Apartamento</tipo_imovel>
-    <url_origem>https://www.brzempreendimentos.com/empreendimentos/portal-torres-de-boreal</url_origem>
-    <fotos/>
-  </imovel>
-  <imovel>
-    <codigo>BRZ-PORTALJARDIMDEANTARE</codigo>
-    <titulo>PORTAL JARDIM DE ANTARES</titulo>
-    <descricao>Este empreendimento atende aos critérios de sustentabilidade e qualidade definido pelo programa Casa + Azul da CAIXA, reconhecendo soluções inteligentes, eficiência e conforto.</descricao>
-    <rua>Av. da Emancipação, 4.813 - Parque dos Pinheiros, Hortolândia - SP</rua>
-    <cidade>Hortolândia</cidade>
-    <estado>SP</estado>
-    <bairro/>
-    <area_util>37.40</area_util>
-    <quartos>2</quartos>
-    <vagas>1</vagas>
-    <banheiros>1</banheiros>
-    <preco>0</preco>
-    <mostrar_preco>nao</mostrar_preco>
-    <status_obra>Lançamento</status_obra>
-    <tipo_imovel>Apartamento</tipo_imovel>
-    <url_origem>https://www.brzempreendimentos.com/empreendimentos/portal-jardim-de-antares</url_origem>
-    <fotos>
-      <foto>https://www.brzempreendimentos.com/img/w1600/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNS8xMS85MzcwYWU0My05OWZiLTRkNDItYjM1Yi1iZjBjYTZlYjAxOWMud2VicD9zdj0yMDI0LTExLTA0JnNzPWJmcXQmc3J0PXNjbyZzcHI9aHR0cHMmc3Q9MjAyNS0wOS0zMFQxMyUzQTI0JTNBMTJaJnNlPTIwMjYtMTItMzFUMjElM0EzOSUzQTEyWiZzcD1yd2RsYWN1cGl5dGZ4JnNpZz1hYlZxQjBpdmRYRnZwNjBJVkNTYllFTCUyRlZON09sJTJCR0s0dmtlJTJCb3c2bFRFJTNE.webp</foto>
-      <foto>https://www.brzempreendimentos.com/img/w800/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNS8xMS85MzcwYWU0My05OWZiLTRkNDItYjM1Yi1iZjBjYTZlYjAxOWMud2VicD9zdj0yMDI0LTExLTA0JnNzPWJmcXQmc3J0PXNjbyZzcHI9aHR0cHMmc3Q9MjAyNS0wOS0zMFQxMyUzQTI0JTNBMTJaJnNlPTIwMjYtMTItMzFUMjElM0EzOSUzQTEyWiZzcD1yd2RsYWN1cGl5dGZ4JnNpZz1hYlZxQjBpdmRYRnZwNjBJVkNTYllFTCUyRlZON09sJTJCR0s0dmtlJTJCb3c2bFRFJTNE.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/545fea25-8d3d-4fe2-ba76-d728b1f20190.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/81ba786a-a8f6-48d4-a06b-19e83eea13e9.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/4b32c1b0-5d6a-43ea-8305-68bd66a98830.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/e089ab13-9b66-4229-b00a-1dfbaa161820.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/22498613-268a-49d9-b1b2-2c38df93b133.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/6b801ba8-beb2-4336-bd19-71f80f249540.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/4/10a1062d-780d-420d-a663-32777ff0a3d2.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/4/5b05abd3-33bc-40d1-83ec-e37b1a6820e2.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/4/318bfa1a-06a2-4c6e-af17-7a231cb69846.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/4/64b601d7-1c75-4044-b05b-06e78878e0c2.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/4/902ee175-1f9e-4f84-b038-4ecb317cdfe4.webp</foto>
-    </fotos>
-  </imovel>
-  <imovel>
-    <codigo>BRZ-PORTALENCANTODASCORE</codigo>
-    <titulo>PORTAL ENCANTO DAS CORES</titulo>
-    <descricao>Clicando em "Aceito todos os Cookies", você concorda com o armazenamento de cookies no seu dispositivo para melhorar a experiência e navegação no site.</descricao>
-    <rua>RUA MOBILES, 121 - BAIRRO JARDIM VITÓRIA, EMBÚ DAS ARTES/SP</rua>
-    <cidade>Embu das Artes</cidade>
-    <estado>SP</estado>
-    <bairro/>
-    <area_util>39.88</area_util>
-    <quartos>2</quartos>
-    <vagas>1</vagas>
-    <banheiros>1</banheiros>
-    <preco>0</preco>
-    <mostrar_preco>nao</mostrar_preco>
-    <status_obra>Lançamento</status_obra>
-    <tipo_imovel>Apartamento</tipo_imovel>
     <url_origem>https://www.brzempreendimentos.com/empreendimentos/portal-encanto-das-cores</url_origem>
-    <fotos>
-      <foto>https://www.brzempreendimentos.com/img/w1600/aHR0cHM6Ly9jZG4ucHJvZC53ZWJzaXRlLWZpbGVzLmNvbS82M2JlZmQyYTIyZDMwZjI0YWYyMjZlMGYvNjc0NjA5MTM4ZDg0NTM0ZDA2NDFlZWRiX0UxNDFfSU1HX1BSTF9QREFfUEFSX1IwMS53ZWJw.webp</foto>
-      <foto>https://www.brzempreendimentos.com/img/w800/aHR0cHM6Ly9jZG4ucHJvZC53ZWJzaXRlLWZpbGVzLmNvbS82M2JlZmQyYTIyZDMwZjI0YWYyMjZlMGYvNjc0NjA5MTM4ZDg0NTM0ZDA2NDFlZWRiX0UxNDFfSU1HX1BSTF9QREFfUEFSX1IwMS53ZWJw.webp</foto>
-      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/67d438813fe83528f026591c_E141_IMG_PRL_FCH_PAR_R01.webp</foto>
-      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/67d476c6c5f50d5c97801e3d_E141_IMG_PRL_PDA_PAR_R01.webp</foto>
-      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/67d476c90e553fb326321c7e_E141_IMG_PRL_PIS_PAR_R01.webp</foto>
-      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/67d4770cc2a9fa574278ca1b_E141-IMG-DEF-CHR-PAR_R00.webp</foto>
-      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/67d4770f9b298be785216559_E141-IMG-DEF-CWB-PAR_R00.webp</foto>
-      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/67d477104cf0b690a0be85ee_E141-IMG-DEF-EPI-PAR_R00.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/7778fbb9-a793-4919-9011-92b66bef7f5a.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/21563208-8bb7-446e-8055-c3c2d51f1e41.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/0546803f-03ef-4b85-9af4-e14799763a56.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/2c04b313-f4a5-4c41-8b9f-d33b5c9f7c78.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/691d5860-94ac-498b-98ee-14b50c0d5c9e.webp</foto>
-    </fotos>
+    <fotos/>
   </imovel>
   <imovel>
     <codigo>BRZ-PORTALENCANTOSDAMATA</codigo>
@@ -129,6 +125,8 @@
       <foto>https://www.brzempreendimentos.com/img/w1600/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi8xMS81NDYzZGRmZC1iMGZmLTQwNWUtYjdkNy02OWUxMjIyMjc3Nzgud2VicD9zdj0yMDI0LTExLTA0JnNzPWJmcXQmc3J0PXNjbyZzcHI9aHR0cHMmc3Q9MjAyNS0wOS0zMFQxMyUzQTI0JTNBMTJaJnNlPTIwMjYtMTItMzFUMjElM0EzOSUzQTEyWiZzcD1yd2RsYWN1cGl5dGZ4JnNpZz1hYlZxQjBpdmRYRnZwNjBJVkNTYllFTCUyRlZON09sJTJCR0s0dmtlJTJCb3c2bFRFJTNE.webp</foto>
       <foto>https://www.brzempreendimentos.com/img/w800/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi8xMS81NDYzZGRmZC1iMGZmLTQwNWUtYjdkNy02OWUxMjIyMjc3Nzgud2VicD9zdj0yMDI0LTExLTA0JnNzPWJmcXQmc3J0PXNjbyZzcHI9aHR0cHMmc3Q9MjAyNS0wOS0zMFQxMyUzQTI0JTNBMTJaJnNlPTIwMjYtMTItMzFUMjElM0EzOSUzQTEyWiZzcD1yd2RsYWN1cGl5dGZ4JnNpZz1hYlZxQjBpdmRYRnZwNjBJVkNTYllFTCUyRlZON09sJTJCR0s0dmtlJTJCb3c2bFRFJTNE.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/96a56c17-5d3a-404d-a456-8236e0aa778b.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/17e8c22f-aeb7-444b-b609-5894fd1428ba.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/0d62fb61-ac70-4141-bd86-4946a7cf8e2a.webp</foto>
     </fotos>
   </imovel>
   <imovel>
@@ -151,11 +149,24 @@
     <fotos>
       <foto>https://www.brzempreendimentos.com/img/w1600/aHR0cHM6Ly9jZG4ucHJvZC53ZWJzaXRlLWZpbGVzLmNvbS82M2JlZmQyYTIyZDMwZjI0YWYyMjZlMGYvNjc4ZmEwNGFkMzMxNTgwYmExZDkyZWQwX0UxMzAtSU1HLVBSTC1QREEtUEFSLVIwMC53ZWJw.webp</foto>
       <foto>https://www.brzempreendimentos.com/img/w800/aHR0cHM6Ly9jZG4ucHJvZC53ZWJzaXRlLWZpbGVzLmNvbS82M2JlZmQyYTIyZDMwZjI0YWYyMjZlMGYvNjc4ZmEwNGFkMzMxNTgwYmExZDkyZWQwX0UxMzAtSU1HLVBSTC1QREEtUEFSLVIwMC53ZWJw.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/5512f0d0-29c9-4547-a914-dbab42919eb1.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/9aa54a9d-574c-4468-bd0b-b39083fe1c6f.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/581ef879-f511-42eb-9b20-aa45f37770a9.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/bb8b6253-63df-4e4e-a148-bb69eade847e.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/daca7a5e-0e66-466b-880e-a943292e2d9e.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/6e900498-97c2-4acd-9970-94627ec983ff.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/aea72466-170b-4ad1-b658-e51430cc2d5e.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/1ae04c13-d0d5-4adf-8962-386967dbe08d.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/eddfcd07-db73-417d-8d15-08b2991ea2ea.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/d346258f-7427-4776-ae16-4500e89f9a73.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/fc57cbbf-c7e7-419e-809c-9da8b78b9247.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/f7ab7b4e-039a-44ab-982f-6e71406253db.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/f1a38584-870e-4a87-ae2b-6572d60991df.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/298cd117-7afd-43bb-9c62-c37d0fc3f84a.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/cbd0582e-715e-4840-baef-2add9c1d19eb.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/1312b05f-7ead-4e30-b654-3b104ce057c4.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/fa00337f-9297-4b74-81db-da819b504533.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/2245774e-5eb5-476a-9163-c3eac243ddb0.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/9080d34e-932e-4288-b42d-04c3c95ecbf6.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/bd061ad2-2992-46e5-b783-349c82847791.webp</foto>
     </fotos>
   </imovel>
   <imovel>
@@ -203,6 +214,8 @@
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/6d0d48e4-a1d7-4da4-b350-435829a8daaa.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/4fbbd64a-ca91-429b-8e28-c4ee4ad30c3b.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/5332bdc4-bcf3-4d4b-bf85-0ac5410534f4.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/bc5dd61e-65b1-4bba-aa6f-8dc6a7d06ad1.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/11/fd3e86bb-e105-4d87-a50a-e836d07c7cba.webp</foto>
       <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/686d1e2e323a6ff8283a305d_E162-IMG-PRL-PIS-PAR-01.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/1/68e9780a-e329-4916-b381-d630ce7ee12c.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/1/0f085038-679c-4bfb-8976-6c0d4dd4379b.webp</foto>
@@ -231,14 +244,14 @@
     <fotos/>
   </imovel>
   <imovel>
-    <codigo>BRZ-SEMTTULO</codigo>
-    <titulo>SEM TÍTULO</titulo>
+    <codigo>BRZ-PORTALVISTADEFLORENA</codigo>
+    <titulo>PORTAL VISTA DE FLORENÇA</titulo>
     <descricao>Clicando em "Aceito todos os Cookies", você concorda com o armazenamento de cookies no seu dispositivo para melhorar a experiência e navegação no site.</descricao>
-    <rua>Av. Cel. Silva Telles, 1002 - 4º andar - Cambuí, Campinas - SP</rua>
-    <cidade>São Paulo</cidade>
+    <rua>RUA VANDERLEI FERNANDES COSTA</rua>
+    <cidade>Paulínia</cidade>
     <estado>SP</estado>
     <bairro/>
-    <area_util>0</area_util>
+    <area_util>60.50</area_util>
     <quartos>2</quartos>
     <vagas>1</vagas>
     <banheiros>1</banheiros>
@@ -247,26 +260,68 @@
     <status_obra>Em Construção</status_obra>
     <tipo_imovel>Apartamento</tipo_imovel>
     <url_origem>https://www.brzempreendimentos.com/empreendimentos/portal-vista-de-florenca</url_origem>
-    <fotos/>
+    <fotos>
+      <foto>https://www.brzempreendimentos.com/img/w1600/aHR0cHM6Ly9jZG4ucHJvZC53ZWJzaXRlLWZpbGVzLmNvbS82M2JlZmQyYTIyZDMwZjI0YWYyMjZlMGYvNjgzMGJhMDE3YjY4MzEyNWE4ZGI3OWYyX0UxMzEtSU1HLURFRi1QREEtTk9ULVBBUi1SMDAud2VicA.webp</foto>
+      <foto>https://www.brzempreendimentos.com/img/w800/aHR0cHM6Ly9jZG4ucHJvZC53ZWJzaXRlLWZpbGVzLmNvbS82M2JlZmQyYTIyZDMwZjI0YWYyMjZlMGYvNjgzMGJhMDE3YjY4MzEyNWE4ZGI3OWYyX0UxMzEtSU1HLURFRi1QREEtTk9ULVBBUi1SMDAud2VicA.webp</foto>
+      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/6830ba017b683125a8db79f2_E131-IMG-DEF-PDA-NOT-PAR-R00.webp</foto>
+      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/68595bd4687488c341447632_E131-IMG-DEF-FCH-PAR-R00.webp</foto>
+      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/68595c04230f34ac3d77d154_E131-IMG-DEF-PRG-PAR-R00.webp</foto>
+      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/68595c45230f34ac3d780a52_E131-IMG-DEF-APT-PAR-R00.webp</foto>
+      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/6830ba01c980905d28777219_E131-IMG-DEF-INT-PAR-R00.webp</foto>
+      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/6830ba01e886faa1b5d2336b_E131-IMG-DEF-PIS-PAR-R00.webp</foto>
+      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/68595beb230f34ac3d77b6bc_E131-IMG-DEF-SAU-PAR-R00.webp</foto>
+      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/68595beef23c4be568838332_E131-IMG-DEF-CHU-PAR-R00.webp</foto>
+      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/68595bf7e14885e52f9df4e0_E131-IMG-DEF-PLY-PAR-R00.webp</foto>
+      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/68595c0de14885e52f9e0778_E131-IMG-DEF-PIQ-PAR-R00.webp</foto>
+      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/68595c33eef0eb4800cadeb6_E131-IMG-DEF-RED-PAR-R00.webp</foto>
+      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/68595bf9eef0eb4800ca9fda_E131-IMG-DEF-EPB-PAR-R00.webp</foto>
+      <foto>https://cdn.prod.website-files.com/63befd2a22d30f24af226e0f/68595b4ab5169c8549692933_E131-IMG-DEF-BIC-PAR-R00.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/ef312e1c-bf29-4e86-8449-e950f65f0a1c.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/bf7e114f-a6f8-45b1-b6fe-8316437b0cdf.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/81ce6d26-27a4-4030-a393-87a245890960.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/42000527-66b1-453e-bb7f-051c169054be.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/44592018-69e9-459b-8bf4-035d81788e47.webp</foto>
+    </fotos>
   </imovel>
   <imovel>
-    <codigo>BRZ-SEMTTULO</codigo>
-    <titulo>SEM TÍTULO</titulo>
+    <codigo>BRZ-PORTALPIET</codigo>
+    <titulo>PORTAL PIETÀ</titulo>
     <descricao>Clicando em "Aceito todos os Cookies", você concorda com o armazenamento de cookies no seu dispositivo para melhorar a experiência e navegação no site.</descricao>
-    <rua>Av. Cel. Silva Telles, 1002 - 4º andar - Cambuí, Campinas - SP</rua>
-    <cidade>São Paulo</cidade>
+    <rua>RUA 1 JI, 362</rua>
+    <cidade>Rio Claro</cidade>
     <estado>SP</estado>
     <bairro/>
-    <area_util>0</area_util>
+    <area_util>33.83</area_util>
     <quartos>2</quartos>
     <vagas>1</vagas>
     <banheiros>1</banheiros>
     <preco>0</preco>
     <mostrar_preco>nao</mostrar_preco>
-    <status_obra>Em Construção</status_obra>
+    <status_obra>Lançamento</status_obra>
     <tipo_imovel>Apartamento</tipo_imovel>
     <url_origem>https://www.brzempreendimentos.com/empreendimentos/portal-pieta</url_origem>
-    <fotos/>
+    <fotos>
+      <foto>https://www.brzempreendimentos.com/img/w1600/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi84LzM3NTRhNzVjLTc0M2ItNGRiYy1iMDNjLTUzNjA1ZWFlZWE5YS53ZWJwP3N2PTIwMjQtMTEtMDQmc3M9YmZxdCZzcnQ9c2NvJnNwcj1odHRwcyZzdD0yMDI1LTA5LTMwVDEzJTNBMjQlM0ExMlomc2U9MjAyNi0xMi0zMVQyMSUzQTM5JTNBMTJaJnNwPXJ3ZGxhY3VwaXl0Zngmc2lnPWFiVnFCMGl2ZFhGdnA2MElWQ1NiWUVMJTJGVk43T2wlMkJHSzR2a2UlMkJvdzZsVEUlM0Q.webp</foto>
+      <foto>https://www.brzempreendimentos.com/img/w800/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi84LzM3NTRhNzVjLTc0M2ItNGRiYy1iMDNjLTUzNjA1ZWFlZWE5YS53ZWJwP3N2PTIwMjQtMTEtMDQmc3M9YmZxdCZzcnQ9c2NvJnNwcj1odHRwcyZzdD0yMDI1LTA5LTMwVDEzJTNBMjQlM0ExMlomc2U9MjAyNi0xMi0zMVQyMSUzQTM5JTNBMTJaJnNwPXJ3ZGxhY3VwaXl0Zngmc2lnPWFiVnFCMGl2ZFhGdnA2MElWQ1NiWUVMJTJGVk43T2wlMkJHSzR2a2UlMkJvdzZsVEUlM0Q.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/4f61be68-94c1-4c3c-b928-9eab37267ef6.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/65d24aa6-f473-4962-9e7c-f78345603a67.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/90e37d6f-e852-4c2d-9d9a-da7998e58b6c.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/1e863493-2146-4e5e-b740-732ad45bca7b.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/3e7644c0-cadb-4c08-bca7-faaf07f6e58d.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/8c8f12ba-2c71-4199-b52a-b25f6e79a770.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/0a205054-3e9c-4b12-a749-015538160f8a.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/cd0a5ec5-e409-4b10-aab3-d886867b32fe.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/ceae5e67-597d-407a-a9a9-bd41d0213832.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/5c2fbf8b-42e3-4c65-b46a-9e8cb49430b6.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/9e4e9ab6-4a15-46f4-968e-6e6822a39a35.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/01eb3689-f2cf-4bf5-bd1b-bede3077075b.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/41d43cf2-4296-4580-9f25-880861230bf4.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/439ca8dd-97b1-4157-9554-4ccc3a9e8e6f.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/8a720c76-8c1a-4ab0-8996-b88152cbc8e6.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/e8d2b2c8-b883-425b-9bce-f9973eee9e83.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/18bf1fe8-1adf-49bf-943b-9b31bd4c6cfc.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/cb2caf51-3e27-4a45-aef7-4bef4ddfbfaf.webp</foto>
+    </fotos>
   </imovel>
   <imovel>
     <codigo>BRZ-PORTALJARDIMDELYRA</codigo>
@@ -292,7 +347,7 @@
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/f24b39e9-c7ec-421c-9401-7dd21075f907.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/a95547df-2f97-4b28-a64d-7cda8390efbf.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/ff40d68b-50dc-4f8d-aa12-75b662d889c4.webp</foto>
-      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/09f3f5ee-7bc8-4422-90d1-1e9330fe563c.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/8/97700d64-8a31-4f07-9ef6-7f325543d653.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/a91a140b-3d93-463b-8b0a-e78cd38050e0.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/776e94fd-0ae6-40c6-844e-104223455399.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/7ad59007-f194-4bb3-9a77-7339515749f5.webp</foto>
@@ -301,23 +356,39 @@
     </fotos>
   </imovel>
   <imovel>
-    <codigo>BRZ-SEMTTULO</codigo>
-    <titulo>SEM TÍTULO</titulo>
+    <codigo>BRZ-PORTALTORRESDEVERONA</codigo>
+    <titulo>PORTAL TORRES DE VERONA</titulo>
     <descricao>Clicando em "Aceito todos os Cookies", você concorda com o armazenamento de cookies no seu dispositivo para melhorar a experiência e navegação no site.</descricao>
-    <rua>Av. Cel. Silva Telles, 1002 - 4º andar - Cambuí, Campinas - SP</rua>
-    <cidade>São Paulo</cidade>
+    <rua>RUA MILED SALOMÃO HOSSRI,280</rua>
+    <cidade>Jaguariúna</cidade>
     <estado>SP</estado>
     <bairro/>
-    <area_util>0</area_util>
+    <area_util>48.34</area_util>
     <quartos>2</quartos>
     <vagas>1</vagas>
     <banheiros>1</banheiros>
     <preco>0</preco>
     <mostrar_preco>nao</mostrar_preco>
-    <status_obra>Em Construção</status_obra>
+    <status_obra>Lançamento</status_obra>
     <tipo_imovel>Apartamento</tipo_imovel>
     <url_origem>https://www.brzempreendimentos.com/empreendimentos/portal-torres-de-verona</url_origem>
-    <fotos/>
+    <fotos>
+      <foto>https://www.brzempreendimentos.com/img/w1600/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi85L2I3MjJmMGQ1LWE5ODYtNDUxOS1hYWJiLWEwODQyMjJiYTA1Zi53ZWJwP3N2PTIwMjQtMTEtMDQmc3M9YmZxdCZzcnQ9c2NvJnNwcj1odHRwcyZzdD0yMDI1LTA5LTMwVDEzJTNBMjQlM0ExMlomc2U9MjAyNi0xMi0zMVQyMSUzQTM5JTNBMTJaJnNwPXJ3ZGxhY3VwaXl0Zngmc2lnPWFiVnFCMGl2ZFhGdnA2MElWQ1NiWUVMJTJGVk43T2wlMkJHSzR2a2UlMkJvdzZsVEUlM0Q.webp</foto>
+      <foto>https://www.brzempreendimentos.com/img/w800/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi85L2I3MjJmMGQ1LWE5ODYtNDUxOS1hYWJiLWEwODQyMjJiYTA1Zi53ZWJwP3N2PTIwMjQtMTEtMDQmc3M9YmZxdCZzcnQ9c2NvJnNwcj1odHRwcyZzdD0yMDI1LTA5LTMwVDEzJTNBMjQlM0ExMlomc2U9MjAyNi0xMi0zMVQyMSUzQTM5JTNBMTJaJnNwPXJ3ZGxhY3VwaXl0Zngmc2lnPWFiVnFCMGl2ZFhGdnA2MElWQ1NiWUVMJTJGVk43T2wlMkJHSzR2a2UlMkJvdzZsVEUlM0Q.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/f1713e71-4ce3-4edf-83a9-e6524606633c.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/1a0dfaf9-325d-44ff-8e43-bda504f2ce72.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/11b945a2-e4fa-4b95-aad5-497612bf32bf.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/8c1a8f6f-b03a-434f-92fc-d233ec218e0c.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/04a13d74-cddf-4407-ba96-19c60445adde.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/a22683e5-3acd-41c7-9e11-d835e7579352.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/f45f354f-665b-4dd0-8ac8-1c2d9ed53dfb.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/cb76caef-06f4-4079-80c0-4e9a5eccacc2.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/48634839-744b-4b4d-84aa-2bb9ea7170f4.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/7372b4dd-495d-42b1-8a99-f18ffb3a6456.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/d13fd5d7-4020-4133-aa43-f9056ced7a95.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/c7f407a2-d2c7-40f6-b908-7ad7f73f01e1.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/334008db-6865-4e47-96e1-455b82b61e9c.webp</foto>
+    </fotos>
   </imovel>
   <imovel>
     <codigo>BRZ-PORTALVISTADEGNOVA</codigo>
@@ -340,12 +411,29 @@
       <foto>https://www.brzempreendimentos.com/img/w1600/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi85LzYyZWRhMjM0LTQxNWQtNDJmYi1iMDllLTExMzg5ZDMzZmUzYy53ZWJwP3N2PTIwMjQtMTEtMDQmc3M9YmZxdCZzcnQ9c2NvJnNwcj1odHRwcyZzdD0yMDI1LTA5LTMwVDEzJTNBMjQlM0ExMlomc2U9MjAyNi0xMi0zMVQyMSUzQTM5JTNBMTJaJnNwPXJ3ZGxhY3VwaXl0Zngmc2lnPWFiVnFCMGl2ZFhGdnA2MElWQ1NiWUVMJTJGVk43T2wlMkJHSzR2a2UlMkJvdzZsVEUlM0Q.webp</foto>
       <foto>https://www.brzempreendimentos.com/img/w800/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi85LzYyZWRhMjM0LTQxNWQtNDJmYi1iMDllLTExMzg5ZDMzZmUzYy53ZWJwP3N2PTIwMjQtMTEtMDQmc3M9YmZxdCZzcnQ9c2NvJnNwcj1odHRwcyZzdD0yMDI1LTA5LTMwVDEzJTNBMjQlM0ExMlomc2U9MjAyNi0xMi0zMVQyMSUzQTM5JTNBMTJaJnNwPXJ3ZGxhY3VwaXl0Zngmc2lnPWFiVnFCMGl2ZFhGdnA2MElWQ1NiWUVMJTJGVk43T2wlMkJHSzR2a2UlMkJvdzZsVEUlM0Q.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/34d11f96-150f-49b7-bf4a-dd0fb1b4ef32.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/ae02e1d4-fb54-4e5e-9217-5a7be722d431.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/07d3063e-4373-4e5f-b601-672bc4bd852c.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/533b760c-bd1b-4696-b26b-9ff1096814c7.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/b2e19fc2-6cf7-4d63-8bb8-ebcc4f9e9148.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/4c0ad4b9-73a1-4ef3-9a6c-65a076866022.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/a2a4f273-f8f5-4330-aa5b-395d327fb7af.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/531691df-0a89-4ae6-8fee-9d20983a0d19.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/2d5eb733-e805-48b8-814a-3ea25fb5a587.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/988ffa22-107c-4cef-8b1b-acb915895236.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/7e0929c1-8299-4b96-aee3-9a2c12a1d8f8.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/bae0bd14-6bfb-488a-966c-7ed977b113cd.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/6fe9f323-d7af-4f29-8503-2fb76b3d7046.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/52b11480-3188-4266-9b99-06127e2bbad3.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/2b7788c9-51fa-49ec-9e4e-ebb9dda0c932.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/bcb604ee-23f0-4d88-ae64-06bd8bf02709.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/921ca77c-e964-4c42-a116-f4ad7d99ce96.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/11/a829efa2-5417-49ce-9824-d395a171dae9.webp</foto>
     </fotos>
   </imovel>
   <imovel>
     <codigo>BRZ-PORTALSONSDECAPELLA</codigo>
     <titulo>PORTAL SONS DE CAPELLA</titulo>
-    <descricao>O JEITO BRZ DE REALIZAR SONHOS. SUA NOVA HISTÓRIA COMEÇA AQUI.</descricao>
+    <descricao>Clicando em "Aceito todos os Cookies", você concorda com o armazenamento de cookies no seu dispositivo para melhorar a experiência e navegação no site.</descricao>
     <rua>RUA JOAQUIM DA COSTA CAMARGO</rua>
     <cidade>Hortolândia</cidade>
     <estado>SP</estado>
@@ -363,30 +451,55 @@
       <foto>https://www.brzempreendimentos.com/img/w1600/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi85LzI1ODk1NTNmLWMyMWItNGQxMS1iOWMwLTIyNmViYjU0YWE0MS53ZWJwP3N2PTIwMjQtMTEtMDQmc3M9YmZxdCZzcnQ9c2NvJnNwcj1odHRwcyZzdD0yMDI1LTA5LTMwVDEzJTNBMjQlM0ExMlomc2U9MjAyNi0xMi0zMVQyMSUzQTM5JTNBMTJaJnNwPXJ3ZGxhY3VwaXl0Zngmc2lnPWFiVnFCMGl2ZFhGdnA2MElWQ1NiWUVMJTJGVk43T2wlMkJHSzR2a2UlMkJvdzZsVEUlM0Q.webp</foto>
       <foto>https://www.brzempreendimentos.com/img/w800/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi85LzI1ODk1NTNmLWMyMWItNGQxMS1iOWMwLTIyNmViYjU0YWE0MS53ZWJwP3N2PTIwMjQtMTEtMDQmc3M9YmZxdCZzcnQ9c2NvJnNwcj1odHRwcyZzdD0yMDI1LTA5LTMwVDEzJTNBMjQlM0ExMlomc2U9MjAyNi0xMi0zMVQyMSUzQTM5JTNBMTJaJnNwPXJ3ZGxhY3VwaXl0Zngmc2lnPWFiVnFCMGl2ZFhGdnA2MElWQ1NiWUVMJTJGVk43T2wlMkJHSzR2a2UlMkJvdzZsVEUlM0Q.webp</foto>
       <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/825b1d8d-6975-444b-bde1-664c998777d8.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/a7f8c221-6355-4e94-87f0-6e990ae6e8fe.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/2fc0e9c0-39f9-45be-a0ee-39278b33624d.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/c8d04676-8957-4c44-94fa-db6ee9ceddc4.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/0b8b7db0-d52a-4e99-9824-ad614fe2146d.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/f78fc588-3dd1-4c43-b1ef-5fa2e60b5169.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/a4ba1ead-0ab2-45b8-aee2-15d7059e5479.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/32cb0049-7d24-4106-a330-5a4c08d29f12.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/0ec8916f-5e69-4f8e-8d9a-802c00103bcd.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/d74be24d-8e0d-4db0-ac74-50f2d2095012.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/6e3ede15-5160-4884-bd1a-4a920cfb4369.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/d4a223db-2741-4f8a-8078-51a9e9e0baff.webp</foto>
     </fotos>
   </imovel>
   <imovel>
-    <codigo>BRZ-SEMTTULO</codigo>
-    <titulo>SEM TÍTULO</titulo>
-    <descricao>
-                Ao clicar em "Enviar mensagem", você concorda com a nossa
-                
-                    Política de Privacidade.
-                </descricao>
-    <rua>Endereço a consultar</rua>
-    <cidade>São Paulo</cidade>
+    <codigo>BRZ-PORTALVILADASTULIPAS</codigo>
+    <titulo>PORTAL VILA DAS TULIPAS</titulo>
+    <descricao>Clicando em "Aceito todos os Cookies", você concorda com o armazenamento de cookies no seu dispositivo para melhorar a experiência e navegação no site.</descricao>
+    <rua>RODOVIA VICE GOV ALMINO MONTEIRO ALVARES AFFONSO</rua>
+    <cidade>Mogi Guaçu</cidade>
     <estado>SP</estado>
     <bairro/>
-    <area_util>0</area_util>
+    <area_util>37.25</area_util>
     <quartos>2</quartos>
     <vagas>1</vagas>
     <banheiros>1</banheiros>
     <preco>0</preco>
     <mostrar_preco>nao</mostrar_preco>
-    <status_obra>Em Construção</status_obra>
+    <status_obra>Lançamento</status_obra>
     <tipo_imovel>Apartamento</tipo_imovel>
     <url_origem>https://www.brzempreendimentos.com/empreendimentos/portal-vila-das-tulipas</url_origem>
-    <fotos/>
+    <fotos>
+      <foto>https://www.brzempreendimentos.com/img/w1600/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi85LzJjNTA0MDg3LTJmNDAtNDc5Mi1hOGQwLWVlMjViOGIyMjBiMi53ZWJwP3N2PTIwMjQtMTEtMDQmc3M9YmZxdCZzcnQ9c2NvJnNwcj1odHRwcyZzdD0yMDI1LTA5LTMwVDEzJTNBMjQlM0ExMlomc2U9MjAyNi0xMi0zMVQyMSUzQTM5JTNBMTJaJnNwPXJ3ZGxhY3VwaXl0Zngmc2lnPWFiVnFCMGl2ZFhGdnA2MElWQ1NiWUVMJTJGVk43T2wlMkJHSzR2a2UlMkJvdzZsVEUlM0Q.webp</foto>
+      <foto>https://www.brzempreendimentos.com/img/w800/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNi85LzJjNTA0MDg3LTJmNDAtNDc5Mi1hOGQwLWVlMjViOGIyMjBiMi53ZWJwP3N2PTIwMjQtMTEtMDQmc3M9YmZxdCZzcnQ9c2NvJnNwcj1odHRwcyZzdD0yMDI1LTA5LTMwVDEzJTNBMjQlM0ExMlomc2U9MjAyNi0xMi0zMVQyMSUzQTM5JTNBMTJaJnNwPXJ3ZGxhY3VwaXl0Zngmc2lnPWFiVnFCMGl2ZFhGdnA2MElWQ1NiWUVMJTJGVk43T2wlMkJHSzR2a2UlMkJvdzZsVEUlM0Q.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/3ffe14c6-1f88-43dc-821e-09f179bcb6ef.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/8fa16088-a78c-4275-9205-5b8761f31cd2.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/d425f782-6eed-4600-bdcd-b08caadc64ee.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/7d920934-4320-48d6-a08a-fcab31f4da65.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/b9a5a6b8-eeca-407c-9aa8-f163d73681da.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/1cae67ef-e3b9-4ea4-bfb6-440f48ca1925.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/23b0ba53-1f58-4740-9bd7-d10f4855095d.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/240fb120-978f-40df-8cb1-026081736909.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/e533bab9-8ac3-4b2b-aa3f-833a4b488420.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/d31b6bb8-9bab-4e83-b2bd-65c3c0df3574.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/da9816ce-8776-40c2-b9a7-3c52c99ab33c.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/12/204e499c-975b-4811-a780-b1dfaca4172b.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/ad24e3f1-0f56-442a-85a3-571be3f269dd.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/90576e82-669c-40fb-b2e5-b55b18f2690f.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2026/9/c2f73671-8456-4a46-a221-c00c7edc4a6d.webp</foto>
+    </fotos>
   </imovel>
   <imovel>
     <codigo>BRZ-PORTALMARDOSCRISTAIS</codigo>
@@ -438,26 +551,31 @@
     <fotos/>
   </imovel>
   <imovel>
-    <codigo>BRZ-SEMTTULO</codigo>
-    <titulo>SEM TÍTULO</titulo>
-    <descricao>
-                Ao clicar em "Enviar mensagem", você concorda com a nossa
-                
-                    Política de Privacidade.
-                </descricao>
-    <rua>Endereço a consultar</rua>
-    <cidade>São Paulo</cidade>
+    <codigo>BRZ-PORTALANTRIOSDOCAMPO</codigo>
+    <titulo>PORTAL ANTÚRIOS DO CAMPO</titulo>
+    <descricao>Clicando em "Aceito todos os Cookies", você concorda com o armazenamento de cookies no seu dispositivo para melhorar a experiência e navegação no site.</descricao>
+    <rua>AV. THEREZA ANA CECON BREDA, 1591 - JARDIM DAS COLINAS, HORTOLÂNDIA - SP, 13183-091</rua>
+    <cidade>Hortolândia</cidade>
     <estado>SP</estado>
     <bairro/>
-    <area_util>0</area_util>
+    <area_util>56</area_util>
     <quartos>2</quartos>
     <vagas>1</vagas>
     <banheiros>1</banheiros>
     <preco>0</preco>
     <mostrar_preco>nao</mostrar_preco>
-    <status_obra>Em Construção</status_obra>
+    <status_obra>Pronto para Morar</status_obra>
     <tipo_imovel>Apartamento</tipo_imovel>
     <url_origem>https://www.brzempreendimentos.com/empreendimentos/portal-anturios-do-campo</url_origem>
-    <fotos/>
+    <fotos>
+      <foto>https://www.brzempreendimentos.com/img/w1600/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNS8xMS85M2VlNjMwZi02MTcxLTQzODctOTFmNy1iNjI0MzVhMzY4MTkud2VicD9zdj0yMDI0LTExLTA0JnNzPWJmcXQmc3J0PXNjbyZzcHI9aHR0cHMmc3Q9MjAyNS0wOS0zMFQxMyUzQTI0JTNBMTJaJnNlPTIwMjYtMTItMzFUMjElM0EzOSUzQTEyWiZzcD1yd2RsYWN1cGl5dGZ4JnNpZz1hYlZxQjBpdmRYRnZwNjBJVkNTYllFTCUyRlZON09sJTJCR0s0dmtlJTJCb3c2bFRFJTNE.webp</foto>
+      <foto>https://www.brzempreendimentos.com/img/w800/aHR0cHM6Ly9jZG5zdG9yYWdlYnJ6LmJsb2IuY29yZS53aW5kb3dzLm5ldC9ibG9iLXN0b3JhZ2UvMjAyNS8xMS85M2VlNjMwZi02MTcxLTQzODctOTFmNy1iNjI0MzVhMzY4MTkud2VicD9zdj0yMDI0LTExLTA0JnNzPWJmcXQmc3J0PXNjbyZzcHI9aHR0cHMmc3Q9MjAyNS0wOS0zMFQxMyUzQTI0JTNBMTJaJnNlPTIwMjYtMTItMzFUMjElM0EzOSUzQTEyWiZzcD1yd2RsYWN1cGl5dGZ4JnNpZz1hYlZxQjBpdmRYRnZwNjBJVkNTYllFTCUyRlZON09sJTJCR0s0dmtlJTJCb3c2bFRFJTNE.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/10/22b4f7a5-d46d-41ff-8403-c44fdbdd6935.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/10/65d7cd97-178d-421e-844e-181493524d62.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/10/15ed874d-2325-4ee3-95f1-c41640ddd04f.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/10/d206a0c0-4e34-4318-b950-a924c12730f3.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/10/fbfbd899-04e3-40bf-b00b-c7ad5f9179dc.webp</foto>
+      <foto>https://cdnstoragebrz.blob.core.windows.net/blob-storage/2025/10/7e6c13af-55d9-47ff-a59b-5b9b619de1a7.webp</foto>
+    </fotos>
   </imovel>
 </imoveis>
